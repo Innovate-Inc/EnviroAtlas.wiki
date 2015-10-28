@@ -10,3 +10,4 @@ LandScope America (collaboration between NatureServe and NatGeo) - THIS IS BIG!!
 ![LandScope America](https://cloud.githubusercontent.com/assets/6422486/10348074/d15c9ebc-6ceb-11e5-8392-e38343524c2c.jpg)
 ---
 USDA (replace NRCS and USFS from current image group) - THIS IS BIG!!
+![usda_large](https://cloud.githubusercontent.com/assets/6422486/10794307/8ec282e4-7d51-11e5-82f7-ce33a09400da.png)
